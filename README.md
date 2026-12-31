@@ -43,8 +43,3 @@ A structured, end-to-end collection of security audits, risk registers, network 
 * **[Automated IP Allow-List Updater](06-python-automation/ip-allow-list-updater/README.md):** Python algorithm (`update_allow_list.py`) that parses `allow_list.txt`, strips revoked IP addresses, and updates network access controls automatically.
 
 ---
-
-## How to Upload to GitHub in One Step
-1. Unzip `google-cybersecurity-portfolio.zip` on your computer.
-2. *(Optional)* Copy any of your original PDF files into their matching folders if you also want downloadable PDF versions alongside the Markdown pages.
-3. Open your GitHub repository, click **Add file > Upload files**, drag everything inside `google-cybersecurity-portfolio/` into the upload box, and click **Commit changes**.
